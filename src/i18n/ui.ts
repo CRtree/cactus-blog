@@ -48,6 +48,10 @@ const en = {
 				desc: "Sundial (晷) — a screen time app for iPhone and iPad that turns app limits into daily allowances, active hours and a shield that explains itself.",
 			},
 			{
+				title: "Cozy Fishing",
+				desc: "Cozy Fishing (钓鱼鱼) — a tiny 3D fishing game in the browser: a still pond seen from a rowboat, with clownfish, lily pads and a sun you can drag around the sky.",
+			},
+			{
 				title: "Youtube Scroll Saver",
 				desc: "A Chrome extension that remembers your spot on any YouTube channel and jumps you back to the last video or Short you watched.",
 			},
@@ -255,6 +259,10 @@ const zh: Dict = {
 			{
 				title: "Sundial",
 				desc: "Sundial（晷）——一款 iPhone 与 iPad 屏幕时间应用，把 App 限额变成每日额度、生效时段，以及会说明理由的拦截。",
+			},
+			{
+				title: "Cozy Fishing",
+				desc: "钓鱼鱼（Cozy Fishing）—— 一款浏览器里的治愈系 3D 钓鱼小游戏：从小船上望向一片静水池塘，有热带鱼、睡莲，还有一颗可以拖着走的太阳。",
 			},
 			{
 				title: "Youtube Scroll Saver",
