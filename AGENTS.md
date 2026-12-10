@@ -133,24 +133,46 @@ the `ogImage`/`ogImageAlt` fields on its `meta` object.
 
 ### Refresh the Sundial screenshots
 
-The device screenshots in `src/assets/sundial/` are cropped from the app repo's
-1.5 store artwork (`~/projects/apple-project/Sundial/marketing/`), not captured
-from this site:
+The device screenshots in `src/assets/sundial/` come from two places. Everything
+is 1194×2742 (phone) or 1866×2554 (iPad) with a rounded alpha mask matching the
+device's corner radius (62 pt for iPhone, 30 pt for iPad), so the website's own
+black device frame shows through the corners.
 
-- `iphone/{en-US,zh-Hans,ja}/0{1..5}-*-framed.jpg` → the phone assets
-  (`screen-today-{en,zh,ja}.webp`, `screen-history-{en,zh,ja}.webp`,
-  `screen-limits-{en,zh,ja}.webp`, `screen-new-limit-{en,zh,ja}.webp`,
-  `screen-shield-{en,zh,ja}.webp`). Those files are 1320×2868 device captures
-  already wrapped in a frame; the raw screen is the 1194×2742 rect at
-  `(63, 63)` (a 63 px paper margin, then a 22 px bezel inset).
-- `ipad/{en-US,zh-Hans,ja}/05-settings-framed.jpg` → `screen-settings-{en,zh,ja}.webp`.
-  Crop the 1866×2554 rect at `(99, 99)` the same way (99 px margin, 16 px inset).
+**Captured from the 2.0 app on an iPhone simulator** (`screen-today`,
+`screen-history`, `screen-pickups`, `screen-challenge` — en, zh, ja). Build the
+app repo, install it on a booted 6.9" simulator, and launch it with:
 
-The crops keep a rounded alpha mask matching the device's corner radius (62 pt
-for iPhone, 30 pt for iPad), so the website's own black device frame shows
-through the corners. `screen-today-*.webp` is also the phone in the OG cards, so
-re-run `scripts/generate-sundial-og.py` after refreshing it. The locale-specific
-screens are paired with the page locale in `SundialLanding.astro`.
+```bash
+-mockData -mockPro -debugSkipAuthGate -debugScene stream -debugPalette ember \
+-debugNoChallengeSheet -AppleLanguages "(en)" -AppleLocale en_US
+# then add one of:
+-debugTab today
+-debugTab history -debugHistoryMetric screenTime
+-debugTab history -debugHistoryMetric pickups
+-debugTab history -debugHistoryMetric challenge -debugSeedChallengeHistory -debugChallengeSeen
+```
+
+`stream` and `ember` are pinned so the set shares one painting and one accent.
+The simulator's **system** locale must be `en_US` (`defaults write
+.GlobalPreferences AppleLocale`) or the status bar clock reads `09:41`; pin the
+rest of the bar with `xcrun simctl status_bar override --time 9:41 --batteryState
+discharging --batteryLevel 100`. Capture at 1320×2868, then resize to 1194×2742
+and copy the alpha channel from an existing phone asset (`screen-limits-en.webp`)
+so every frame keeps the same corner radius.
+
+**Still the 1.5 store artwork** (`screen-limits`, `screen-new-limit`,
+`screen-shield`, and the iPad `screen-settings`) — the shield cannot be produced
+on a simulator. They were cropped from `~/projects/apple-project/Sundial/marketing/`:
+
+- `iphone/{en-US,zh-Hans,ja}/0{3,4,5}-*-framed.jpg` → the raw screen is the
+  1194×2742 rect at `(63, 63)` (a 63 px paper margin, then a 22 px bezel inset).
+- `ipad/{en-US,zh-Hans,ja}/05-settings-framed.jpg` → the 1866×2554 rect at
+  `(99, 99)` (99 px margin, 16 px inset).
+
+They share the stream scene and ember palette, so they still sit beside the 2.0
+captures. `screen-today-*` is also the phone in the OG cards: re-run
+`scripts/generate-sundial-og.py` after refreshing it. The locale-specific screens
+are paired with the page locale in `SundialLanding.astro`.
 
 ## Deployment
 

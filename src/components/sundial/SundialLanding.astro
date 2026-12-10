@@ -8,6 +8,9 @@ import { localizeHome, localizePath, useTranslations, type Lang } from "@/i18n/u
 import PageLayout from "@/layouts/Base.astro";
 
 import icon from "@/assets/sundial/icon.webp";
+import screenChallengeEn from "@/assets/sundial/screen-challenge-en.webp";
+import screenChallengeJa from "@/assets/sundial/screen-challenge-ja.webp";
+import screenChallengeZh from "@/assets/sundial/screen-challenge-zh.webp";
 import screenHistoryEn from "@/assets/sundial/screen-history-en.webp";
 import screenHistoryJa from "@/assets/sundial/screen-history-ja.webp";
 import screenHistoryZh from "@/assets/sundial/screen-history-zh.webp";
@@ -17,6 +20,9 @@ import screenLimitsZh from "@/assets/sundial/screen-limits-zh.webp";
 import screenNewLimitEn from "@/assets/sundial/screen-new-limit-en.webp";
 import screenNewLimitJa from "@/assets/sundial/screen-new-limit-ja.webp";
 import screenNewLimitZh from "@/assets/sundial/screen-new-limit-zh.webp";
+import screenPickupsEn from "@/assets/sundial/screen-pickups-en.webp";
+import screenPickupsJa from "@/assets/sundial/screen-pickups-ja.webp";
+import screenPickupsZh from "@/assets/sundial/screen-pickups-zh.webp";
 import screenSettingsEn from "@/assets/sundial/screen-settings-en.webp";
 import screenSettingsJa from "@/assets/sundial/screen-settings-ja.webp";
 import screenSettingsZh from "@/assets/sundial/screen-settings-zh.webp";
@@ -47,25 +53,31 @@ const appStoreUrl = `https://apps.apple.com/${storefronts[lang]}/app/id${appStor
 
 const screens: Record<Lang, Record<string, ImageMetadata>> = {
 	en: {
+		challenge: screenChallengeEn,
 		history: screenHistoryEn,
 		limits: screenLimitsEn,
 		"new-limit": screenNewLimitEn,
+		pickups: screenPickupsEn,
 		settings: screenSettingsEn,
 		shield: screenShieldEn,
 		today: screenTodayEn,
 	},
 	zh: {
+		challenge: screenChallengeZh,
 		history: screenHistoryZh,
 		limits: screenLimitsZh,
 		"new-limit": screenNewLimitZh,
+		pickups: screenPickupsZh,
 		settings: screenSettingsZh,
 		shield: screenShieldZh,
 		today: screenTodayZh,
 	},
 	ja: {
+		challenge: screenChallengeJa,
 		history: screenHistoryJa,
 		limits: screenLimitsJa,
 		"new-limit": screenNewLimitJa,
+		pickups: screenPickupsJa,
 		settings: screenSettingsJa,
 		shield: screenShieldJa,
 		today: screenTodayJa,
@@ -75,9 +87,11 @@ const screens: Record<Lang, Record<string, ImageMetadata>> = {
 const screenSet = screens[lang];
 
 const featureImages: Record<string, ImageMetadata> = {
+	challenge: screenSet.challenge,
 	history: screenSet.history,
 	hours: screenSet["new-limit"],
 	limits: screenSet.limits,
+	pickups: screenSet.pickups,
 	shield: screenSet.shield,
 };
 

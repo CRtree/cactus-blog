@@ -56,7 +56,7 @@ CONTENT = {
         "headline": ["A limit should feel", "like a sundial."],
         "desc": [
             "Daily limits with active hours, a shield that says why,",
-            "pickups, and 30 days of history in one heatmap.",
+            "pickups, a phone-free challenge, a month of history.",
         ],
         "sub": "SCREEN TIME FOR iPHONE & iPAD",
         "headline_latin": True,
@@ -64,7 +64,7 @@ CONTENT = {
     "ja": {
         "headline": ["今日を、", "一枚の絵に。"],
         "desc": [
-            "スクリーンタイムとピックアップ、",
+            "スクリーンタイムとピックアップ、オフライン・チャレンジ、",
             "30日間の履歴をひと目で。",
         ],
         "sub": "IPHONE と IPAD のスクリーンタイム",
@@ -74,7 +74,7 @@ CONTENT = {
         "headline": ["限额应该像日晷，", "而不是秒表。"],
         "desc": [
             "带生效时段的每日 App 限额、会说明理由的拦截、",
-            "拿起次数，以及 30 天历史热力图。",
+            "拿起次数、离线挑战，以及 30 天历史热力图。",
         ],
         "sub": "IPHONE 与 IPAD 屏幕时间应用",
         "headline_latin": False,

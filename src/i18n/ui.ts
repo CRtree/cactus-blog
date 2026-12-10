@@ -76,7 +76,7 @@ const en = {
 	sundial: {
 		title: "Sundial",
 		description:
-			"Sundial (晷) is a screen time app for iPhone and iPad — daily limits with active hours, a shield that says why, pickups, and 30 days of history in one heatmap.",
+			"Sundial (晷) is a screen time app for iPhone and iPad — daily limits with active hours, a shield that says why, pickups, a phone-free challenge, and a month of history in one heatmap.",
 		brandSub: "Screen time for iPhone & iPad",
 		heroTitle: "A limit should feel like a sundial, not a stopwatch.",
 		lede: "Give the apps that eat your day a daily allowance — all day, or only during the hours you choose. When the time runs out, iOS blocks the app itself, and the shield repeats the reason you set.",
@@ -91,7 +91,7 @@ const en = {
 		chipLabel: "Screen time",
 		chipValue: "2h 28m",
 		heroAlt:
-			"Sundial's Today tab: today's screen time, 140 pickups, the top three apps, and an ink-wash landscape.",
+			"Sundial's Today tab: today's screen time, 140 pickups and 128 notifications, the top three apps, the Phone-Free Challenge pill, and an ink-wash landscape.",
 		features: [
 			{
 				id: "limits",
@@ -133,36 +133,62 @@ const en = {
 				alt: "Sundial's app shield: a sun icon, the line '2 hr done for today.', the reason 'For my health. Put the phone down.', and two buttons.",
 			},
 			{
-				id: "history",
+				id: "pickups",
 				index: "04",
+				eyebrow: "Pickups",
+				title: "Counted to the pickup",
+				body: "The same month grid, flipped from screen time to pickups. Pick a day and its card opens: how many times you picked the phone up, the first pickup of the day, how many apps you opened and how many notifications arrived — then which apps called you back, and how much of it was social.",
+				bullets: [
+					"First pickup, apps opened, notifications",
+					"Which apps pull you back, ranked",
+					"The month's daily average",
+				],
+				alt: "Sundial's History tab on the pickups measure: a month of days as a warm heatmap, with one day opened to show 140 pickups, the first pickup at 06:52, 12 apps, 128 notifications, the app breakdown and the category treemap.",
+			},
+			{
+				id: "challenge",
+				index: "05",
+				eyebrow: "Phone-Free Challenge",
+				title: "The hours away, counted",
+				body: "Start a challenge, lock the screen, put the phone down. Come back and Sundial has the session: how long you stayed away, and where it sat in the day. A fortnight of attempts sits behind it — your best, your streak, and today's longest — so leaving the phone alone becomes something you can see.",
+				bullets: [
+					"Start from the Lock Screen or Today",
+					"Best, streak and today's longest",
+					"A fortnight of attempts, drawn hour by hour",
+				],
+				alt: "Sundial's History tab on the challenge measure: a fortnight of phone-free sessions drawn as orange bars on a 24-hour band, with best 4.0h, a 3-day streak, today's longest 42 min, and the day-by-day log underneath.",
+			},
+			{
+				id: "history",
+				index: "06",
 				eyebrow: "History",
 				title: "See the shape of your habit",
-				body: "Thirty days in one heatmap, shaded by how much you used. Switch between screen time and pickups to see what actually pulls you back: which apps, which categories, your first pickup and your daily average.",
+				body: "Thirty days in one heatmap, shaded by how much you used. Screen time, pickups and the phone-free challenge are three measures of the same month — one tap apart. Open a day for its apps, its categories, and how much of it the day took.",
 				bullets: [
-					"Screen time and pickups, one tap apart",
 					"30 days at a glance",
-					"Per-day apps, categories and averages",
+					"Three measures, one grid",
+					"Per-day apps, categories and totals",
 				],
-				alt: "Sundial's History tab on the pickups measure: 30 days as a warm heatmap, with one day opened to show 140 pickups, the app breakdown and the category treemap.",
+				alt: "Sundial's History tab on the screen-time measure: a month of days as a heatmap, with one day opened to show 6h 23m, the app breakdown and the category treemap.",
 			},
 		],
 		themes: {
-			index: "05",
+			index: "07",
 			eyebrow: "Appearance",
 			title: "Any colour is a theme.",
-			body: "Six curated palettes ship with the app. The seventh disc is yours: open it and pick any colour with the system picker or a HEX value, and the accent, the history grid and the tab bar follow. Light and dark follow your device, and the painting behind it shifts with the day. Pro unlocks the full set.",
+			body: "Six curated palettes ship with the app, and five ink-wash paintings rotate with the day. Light and dark follow your device. Pro adds the two things a palette cannot contain: the seventh disc, where any colour — system picker or a HEX value — becomes the accent; and your own photograph behind the day.",
 			bullets: [
-				"Six palettes, plus your own colour",
+				"Six palettes and five paintings, free",
+				"Pro: any colour and your own photo",
 				"Light and dark, every scene",
-				"iPhone, iPad and foldables",
 			],
 			alt: "Sundial's Settings on an iPad: the appearance rows for theme colour, light and dark mode, and background scene.",
 		},
 		extras: [
 			{
 				icon: "mdi:widgets-outline",
-				title: "On your Home Screen",
-				body: "Today's figure and your most urgent rules live on the Home Screen, small or medium.",
+				title: "Home and Lock Screen",
+				body: "Today's figure and your most urgent rules on the Home Screen; on the Lock Screen, the phone-free challenge.",
 			},
 			{
 				icon: "mdi:heart-pulse",
@@ -170,9 +196,9 @@ const en = {
 				body: "A running estimate of today's screen time, draining as the hours do.",
 			},
 			{
-				icon: "mdi:gesture-tap",
-				title: "Pickups, counted",
-				body: "Every time you pick the phone up is counted, then shown beside screen time so you can see what pulls you back.",
+				icon: "mdi:bell-ring-outline",
+				title: "Notifications, counted",
+				body: "How many notifications arrived, and how many apps you opened, on each day's own card.",
 			},
 			{
 				icon: "mdi:weather-night",
@@ -191,7 +217,7 @@ const en = {
 			},
 		],
 		quiet: {
-			index: "06",
+			index: "08",
 			eyebrow: "Quiet by design",
 			title: "No account. No server. No analytics. No ads.",
 			body: "Sundial reads only your total usage time through Apple's Screen Time framework — never what you do inside an app. Usage, limits and settings stay on your device.",
@@ -200,12 +226,12 @@ const en = {
 		pro: {
 			eyebrow: "Sundial Pro",
 			title: "One purchase. Yours for good.",
-			body: "No subscription, nothing to cancel. Pro opens every palette (and the custom colour), every background scene, and the Home Screen widget. The heart of the app — limits, shields and history — is free.",
+			body: "No subscription, nothing to cancel. Pro is the widgets, your own colour, your own photograph as the background, pickup history and your challenge record. The app itself — screen time, limits, shields, six palettes, five paintings — is free.",
 			badge: "One-time unlock",
 			bullets: [
-				"Six palettes, plus your own colour",
-				"Every ink-wash scene",
-				"Home Screen widget, all sizes",
+				"Home and Lock Screen widgets",
+				"Pickup history and your challenge record",
+				"Your own colour and your own photo",
 			],
 			note: "No subscription. Ever.",
 		},
@@ -289,7 +315,7 @@ const zh: Dict = {
 	sundial: {
 		title: "Sundial",
 		description:
-			"Sundial（晷）是一款 iPhone 与 iPad 屏幕时间应用——带生效时段的每日限额、会说明理由的拦截页、拿起次数，以及一张 30 天历史热力图。",
+			"Sundial（晷）是一款 iPhone 与 iPad 屏幕时间应用——带生效时段的每日限额、会说明理由的拦截页、拿起次数、离线挑战，以及一张 30 天历史热力图。",
 		brandSub: "iPhone 与 iPad 屏幕时间应用",
 		heroTitle: "限额应该像日晷，而不是秒表。",
 		lede: "给那些偷走你一天的 App 设定每日额度——全天生效，或只在设定的时段里计数。时间用完之后，iOS 会直接屏蔽 App 本身，拦截页会重申你当初设定的理由。",
@@ -303,7 +329,8 @@ const zh: Dict = {
 		heroMeta: "免费使用 · Sundial Pro 一次买断 · 永不订阅",
 		chipLabel: "屏幕时间",
 		chipValue: "2.5 小时",
-		heroAlt: "Sundial 的「今天」标签页：今日屏幕时间、140 次拿起、前三名 App，以及一幅水墨风景。",
+		heroAlt:
+			"Sundial 的「今天」标签页：今日屏幕时间、140 次拿起与 128 条通知、前三名 App、「离线挑战」按钮，以及一幅水墨风景。",
 		features: [
 			{
 				id: "limits",
@@ -333,28 +360,50 @@ const zh: Dict = {
 				alt: "Sundial 的 App 拦截页：一个太阳图标、一句「今天的 2 小时已完成。」、理由「为了我的健康，把手机放下。」，以及「今天到此为止」和「还不想结束」两个按钮。",
 			},
 			{
-				id: "history",
+				id: "pickups",
 				index: "04",
+				eyebrow: "拿起次数",
+				title: "细到每一次拿起",
+				body: "同一张月历，从「屏幕时间」切到「拿起次数」。点开某一天，卡片会告诉你拿起了多少次、第一次拿起是几点、打开了几个 App、收到多少通知，再列出是谁把你叫回去，以及社交占了多少。",
+				bullets: ["第一次拿起、打开的 App、通知数", "谁在把你拉回手机", "整月的日均拿起次数"],
+				alt: "Sundial 的「历史」标签页，切到「拿起次数」：整个月以热力图呈现，展开某一天可见 140 次拿起、第一次拿起 06:52、12 个 App、128 条通知，以及 App 明细与类别占比。",
+			},
+			{
+				id: "challenge",
+				index: "05",
+				eyebrow: "离线挑战",
+				title: "离开手机的时间，也算数",
+				body: "开始一次挑战，锁屏，把手机放下。回来时，Sundial 已经记下这一次：离开了多久，落在一天里的什么时候。背后还有过去两周的每一次尝试——最佳、连续、今日最长，让「不碰手机」变成看得见的事。",
+				bullets: [
+					"从锁屏小组件或「今天」开始",
+					"最佳、连续与今日最长",
+					"两周的尝试，按小时画成一条带子",
+				],
+				alt: "Sundial 的「历史」标签页，切到「离线时长」：过去两周的挑战以橙色色块画在 24 小时时间带上，下方是最佳 4.0 小时、连续 3 天、今日最长 42 分钟，以及按天分组的记录。",
+			},
+			{
+				id: "history",
+				index: "06",
 				eyebrow: "历史",
 				title: "看见习惯的形状",
-				body: "用一张热力图呈现最近 30 天，颜色深浅代表用时多少。在屏幕使用时间与拿起次数之间切换，看清究竟是什么把你拉回手机：哪些 App、哪些类别、第一次拿起的时间，以及日均拿起次数。",
-				bullets: ["屏幕时间与拿起次数，一键切换", "30 天一眼看完", "按天查看 App、类别与均值"],
-				alt: "Sundial 的「历史」标签页，切到「拿起次数」：以热力图展示最近 30 天，展开某一天可见 140 次拿起、App 明细与类别占比。",
+				body: "用一张热力图呈现最近 30 天，颜色深浅代表用时多少。屏幕时间、拿起次数与离线挑战，是同一个月的三种量法——切一下就能对照。点开某一天，可以看到 App、类别，以及它占去了一天里的多少。",
+				bullets: ["30 天一眼看完", "三种量法，同一张图", "按天查看 App、类别与总量"],
+				alt: "Sundial 的「历史」标签页，切到「屏幕时间」：以热力图展示最近 30 天，展开某一天可见 6.4 小时、App 明细与类别占比。",
 			},
 		],
 		themes: {
-			index: "05",
+			index: "07",
 			eyebrow: "外观",
 			title: "任何颜色，都能成为主题。",
-			body: "App 自带六种精选配色。第七格是你的：打开它，用系统取色器或 HEX 值调出任意颜色，强调色、历史热力图和标签栏都会随之改变。浅色与深色跟随系统，背后的水墨也随昼夜流转。Pro 解锁全部外观。",
-			bullets: ["六种精选配色，加上你的颜色", "浅色、深色与每一幅场景", "iPhone、iPad 与折叠屏"],
+			body: "App 自带六种精选配色，五幅水墨画随日子轮换，浅色与深色跟随系统。Pro 补上配色给不了的两样：色轮——用系统取色器或 HEX 值调出任意强调色；以及把你自己的照片放在一天的背后。",
+			bullets: ["六种配色、五幅水墨，免费", "Pro：任意颜色与自己的照片", "浅色、深色与每一幅场景"],
 			alt: "Sundial 在 iPad 上的「设置」：主题配色、浅色/深色外观与背景场景三行设置。",
 		},
 		extras: [
 			{
 				icon: "mdi:widgets-outline",
-				title: "在「主屏幕」上",
-				body: "今日数字与最紧迫的规则就在主屏幕小组件上，支持小号与中号。",
+				title: "主屏幕与锁屏",
+				body: "今日数字与最紧迫的规则在主屏幕小组件上；锁屏上，则是离线挑战。",
 			},
 			{
 				icon: "mdi:heart-pulse",
@@ -362,9 +411,9 @@ const zh: Dict = {
 				body: "对今日屏幕时间的实时估算，随时间流逝而消耗。",
 			},
 			{
-				icon: "mdi:gesture-tap",
-				title: "拿起次数",
-				body: "每一次拿起手机都会被记录，并与屏幕时间并列呈现，让你看清是什么把你拉回手机。",
+				icon: "mdi:bell-ring-outline",
+				title: "通知也在计数",
+				body: "每天收到多少通知、打开过几个 App，都写在当天的卡片上。",
 			},
 			{
 				icon: "mdi:weather-night",
@@ -383,7 +432,7 @@ const zh: Dict = {
 			},
 		],
 		quiet: {
-			index: "06",
+			index: "08",
 			eyebrow: "安静的设计",
 			title: "无需账号。没有服务器。没有统计分析。没有广告。",
 			body: "Sundial 仅通过 Apple 的「屏幕时间」框架读取你的总计用时——绝不窥探你在 App 内做了什么。用量、限额与设置都留在你的设备上。",
@@ -392,9 +441,9 @@ const zh: Dict = {
 		pro: {
 			eyebrow: "Sundial Pro",
 			title: "一次购买，永久拥有。",
-			body: "没有订阅，也无需取消。Pro 解锁全部配色（以及自定义颜色）、全部背景场景和主屏幕小组件。应用的核心——限额、拦截与历史——始终免费。",
+			body: "没有订阅，也无需取消。Pro 是小组件、自定义主题色、用自己的照片做背景、拿起记录与挑战记录。应用本身——屏幕时间、限额、拦截、六种配色、五幅水墨画——始终免费。",
 			badge: "一次买断",
-			bullets: ["六种配色，加上你的颜色", "每一幅水墨场景", "全尺寸主屏幕小组件"],
+			bullets: ["主屏幕与锁屏小组件", "拿起记录与挑战记录", "自定义颜色与自己的照片"],
 			note: "永不订阅。",
 		},
 		final: {
@@ -439,7 +488,7 @@ const jaProduct = {
 	sundial: {
 		title: "Sundial",
 		description:
-			"Sundial（晷）は iPhone と iPad のスクリーンタイムアプリ。有効な時間帯つきの1日の上限、理由を伝えるブロック、ピックアップ、30日間の履歴をひとつのヒートマップに。",
+			"Sundial（晷）は iPhone と iPad のスクリーンタイムアプリ。有効な時間帯つきの1日の上限、理由を伝えるブロック、ピックアップ、オフライン・チャレンジ、30日間の履歴をひとつのヒートマップに。",
 		brandSub: "iPhone と iPad のスクリーンタイム",
 		heroTitle: "上限はタイマーではなく、日時計のように。",
 		lede: "一日を奪うアプリに、1日の上限を。一日中でも、自分で選んだ時間帯だけでも。時間を使い切ると、iOS がアプリそのものをブロックします。ブロック画面は、あなたが設定した理由をもう一度伝えます。",
@@ -454,7 +503,7 @@ const jaProduct = {
 		chipLabel: "スクリーンタイム",
 		chipValue: "2.5 時間",
 		heroAlt:
-			"Sundial の「今日」タブ。今日のスクリーンタイム、ピックアップ140回、上位3つのアプリ、水墨画の風景。",
+			"Sundial の「今日」タブ。今日のスクリーンタイム、ピックアップ140回と通知128件、上位3つのアプリ、オフライン・チャレンジのボタン、水墨画の風景。",
 		features: [
 			{
 				id: "limits",
@@ -492,36 +541,62 @@ const jaProduct = {
 				alt: "Sundial のアプリブロック画面。太陽のアイコン、「今日の2時間、完了しました。」という一文、「健康のため。スマホを置こう。」という理由、2つのボタン。",
 			},
 			{
-				id: "history",
+				id: "pickups",
 				index: "04",
+				eyebrow: "ピックアップ",
+				title: "ピックアップまで数えて",
+				body: "同じ月のグリッドを、スクリーンタイムからピックアップへ。日を選べば、その日のカードが開きます。何回手に取ったか、最初に手に取った時刻、開いたアプリの数、届いた通知の数——そして、何があなたを呼び戻したのか、そのどれだけが SNS だったのかまで。",
+				bullets: [
+					"最初のピックアップ、アプリ、通知",
+					"呼び戻すアプリがわかる",
+					"ひと月の1日平均まで",
+				],
+				alt: "Sundial の「履歴」タブ（ピックアップ表示）。ひと月を暖かいヒートマップで表示し、ある日を開くとピックアップ140回、最初のピックアップ 06:52、12個のアプリ、128件の通知、アプリ別の内訳とカテゴリのツリーマップが見える。",
+			},
+			{
+				id: "challenge",
+				index: "05",
+				eyebrow: "オフライン・チャレンジ",
+				title: "スマホから離れていた時間も、数える",
+				body: "チャレンジを始めて画面をロックし、スマホを置く。戻ってくると、Sundial がその一回を記録しています——どれだけ離れていたか、一日のどこにあったか。その背後には直近二週間の挑戦が並び、ベスト、連続日数、今日の最長がひと目でわかります。",
+				bullets: [
+					"ロック画面のウィジェットか「今日」から開始",
+					"ベスト、連続、今日の最長",
+					"二週間の挑戦を時間帯に描く",
+				],
+				alt: "Sundial の「履歴」タブ（オフライン表示）。直近二週間の挑戦が24時間の帯にオレンジのブロックで描かれ、ベスト4.0時間、連続3日、今日の最長42分、その下に日ごとの記録が並ぶ。",
+			},
+			{
+				id: "history",
+				index: "06",
 				eyebrow: "履歴",
 				title: "習慣の形が見えてくる",
-				body: "直近30日を1枚のヒートマップに。使った時間に応じて色が濃くなります。スクリーンタイムとピックアップを切り替えて、何があなたをスマホに引き戻しているのかを見つけましょう。アプリ、カテゴリ、最初に手に取った時刻、1日の平均回数までわかります。",
+				body: "直近30日を1枚のヒートマップに。使った時間に応じて色が濃くなります。スクリーンタイム、ピックアップ、オフライン・チャレンジは同じひと月の三つの測り方で、タップで切り替わります。日を開けば、アプリ、カテゴリ、その日をどれだけ使ったかまでわかります。",
 				bullets: [
-					"スクリーンタイムとピックアップをワンタップで切替",
 					"30日間をひと目で",
-					"日ごとのアプリ、カテゴリ、平均",
+					"三つの測り方、ひとつのグリッド",
+					"日ごとのアプリ、カテゴリ、合計",
 				],
-				alt: "Sundial の「履歴」タブ（ピックアップ表示）。直近30日を暖かいヒートマップで表示し、ある日を開くとピックアップ140回、アプリ別の内訳、カテゴリのツリーマップが見える。",
+				alt: "Sundial の「履歴」タブ（スクリーンタイム表示）。ひと月をヒートマップで表示し、ある日を開くと6.4時間、アプリ別の内訳、カテゴリのツリーマップが見える。",
 			},
 		],
 		themes: {
-			index: "05",
+			index: "07",
 			eyebrow: "外観",
 			title: "どんな色も、テーマになる。",
-			body: "アプリには6つの厳選パレットが入っています。7つ目のディスクはあなたのもの。開いてシステムのカラーピッカーか HEX 値で好きな色を選ぶと、アクセント、履歴のヒートマップ、タブバーがその色に変わります。ライト／ダークはデバイスに従い、背景の水墨画は一日の移ろいとともに変わります。Pro で全セットをアンロック。",
+			body: "アプリには6つの厳選パレット、日ごとに巡る5枚の水墨画、デバイスに従うライト／ダークが入っています。Pro が足すのは、パレットにはできない二つ——システムのカラーピッカーか HEX 値で好きな色をアクセントにする色相環と、自分の写真を一日の背景にすること。",
 			bullets: [
-				"6つのパレット＋自分だけの色",
+				"6つのパレットと5枚の絵は無料",
+				"Pro：好きな色と自分の写真",
 				"ライト／ダークとすべての背景",
-				"iPhone、iPad、折りたたみ端末",
 			],
 			alt: "iPad の Sundial の「設定」。テーマカラー、ライト／ダーク、背景シーンの外観設定が並ぶ。",
 		},
 		extras: [
 			{
 				icon: "mdi:widgets-outline",
-				title: "ホーム画面に",
-				body: "今日の数字といちばん気になるルールを、ホーム画面のウィジェットに。小サイズと中サイズに対応。",
+				title: "ホーム画面とロック画面に",
+				body: "今日の数字といちばん気になるルールをホーム画面のウィジェットに。ロック画面には、オフライン・チャレンジを。",
 			},
 			{
 				icon: "mdi:heart-pulse",
@@ -529,9 +604,9 @@ const jaProduct = {
 				body: "今日のスクリーンタイムの推定値。時間が過ぎるほど下がっていきます。",
 			},
 			{
-				icon: "mdi:gesture-tap",
-				title: "ピックアップ",
-				body: "スマホを手に取るたびに記録し、スクリーンタイムと並べて表示。何があなたを引き戻しているのかがわかります。",
+				icon: "mdi:bell-ring-outline",
+				title: "通知も数える",
+				body: "届いた通知の数と、開いたアプリの数。どちらもその日のカードに。",
 			},
 			{
 				icon: "mdi:weather-night",
@@ -550,7 +625,7 @@ const jaProduct = {
 			},
 		],
 		quiet: {
-			index: "06",
+			index: "08",
 			eyebrow: "静かな設計",
 			title: "アカウントなし。サーバーなし。解析なし。広告なし。",
 			body: "Sundial は Apple のスクリーンタイムフレームワークを通じて、合計の使用時間だけを読み取ります。アプリ内での行動を見ることはありません。使用状況、制限、設定はデバイスの中にとどまります。",
@@ -559,12 +634,12 @@ const jaProduct = {
 		pro: {
 			eyebrow: "Sundial Pro",
 			title: "一度の購入で、ずっとあなたのもの。",
-			body: "サブスクリプションはなく、解約するものもありません。Pro はすべてのパレット（カスタムカラーを含む）、すべての背景シーン、ホーム画面ウィジェットをアンロックします。アプリの中心である制限、ブロック、履歴は無料です。",
+			body: "サブスクリプションはなく、解約するものもありません。Pro はウィジェット、カスタムカラー、自分の写真の背景、ピックアップの履歴、チャレンジの記録です。アプリそのもの——スクリーンタイム、制限、ブロック、6つのパレット、5枚の水墨画——は無料です。",
 			badge: "買い切り",
 			bullets: [
-				"6つのパレット＋自分だけの色",
-				"すべての水墨シーン",
-				"全サイズのホーム画面ウィジェット",
+				"ホーム画面とロック画面のウィジェット",
+				"ピックアップの履歴とチャレンジの記録",
+				"自分だけの色と自分の写真",
 			],
 			note: "サブスクリプションはありません。",
 		},
